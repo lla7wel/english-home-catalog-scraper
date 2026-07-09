@@ -8,3 +8,6 @@ data/output/
 
 # Keep the reference catalog
 !data/input/catalog.csv
+
+# The real business catalog (prices) stays local; a structural sample is tracked.
+data/input/catalog.csv

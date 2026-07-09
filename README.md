@@ -15,7 +15,7 @@ multi-agent system.
 ```
 data/
 ├── input/
-│   └── catalog.csv                     # your reference file (NEVER modified)
+│   └── catalog.csv (local; see data/input/catalog.sample.csv for the format)                     # your reference file (NEVER modified)
 ├── images/
 │   └── <code>-<slug>/                  # one folder per product
 │       ├── 01.jpg
