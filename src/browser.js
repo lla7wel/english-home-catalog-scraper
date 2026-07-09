@@ -18,7 +18,7 @@ const CHROME_CANDIDATES = {
   ],
   linux: ['/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium-browser', '/usr/bin/chromium'],
   win32: [
-    'C\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
     'C\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
   ],
 };

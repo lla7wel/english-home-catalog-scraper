@@ -25,10 +25,6 @@ export function slugFromUrl(url) {
 }
 
 // Extract the first run of N+ digits (used for barcode / code parsing).
-export function firstDigits(text, min = 8) {
-  const m = String(text || '').match(new RegExp(`\\d{${min},}`));
-  return m ? m[0] : '';
-}
 
 // Minimal RFC-4180-ish CSV field escaping.
 export function csvField(value) {
