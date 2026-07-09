@@ -1,0 +1,16 @@
+{
+  "name": "english-home-tr-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local scraper for English Home Turkey that builds a product image database.",
+  "type": "module",
+  "scripts": {
+    "scrape": "node src/scrape.js",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
