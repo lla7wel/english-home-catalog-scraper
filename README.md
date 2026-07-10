@@ -1,6 +1,6 @@
 # english-home-tr-scraper
 
-> Feeds the catalog of [english-home-ai-platform](https://github.com/lla7wel/english-home-ai-platform), a production AI customer-service platform.
+> Feeds the catalog of [Customer-Service-Agent](https://github.com/lla7wel/Customer-Service-Agent), a production AI customer-service platform.
 
 A local scraper for **English Home Turkey** (`englishhome.com`). It discovers every
 product on the site, opens each product page, and builds a **local product-image
