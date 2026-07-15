@@ -1,5 +1,5 @@
 {
-  "name": "english-home-tr-scraper",
+  "name": "english-home-catalog-scraper",
   "version": "1.0.0",
   "private": true,
   "description": "Local scraper for English Home Turkey that builds a product image database.",

@@ -1,4 +1,4 @@
-# english-home-tr-scraper
+# english-home-catalog-scraper
 
 > Feeds the catalog of [Customer-Service-Agent](https://github.com/lla7wel/Customer-Service-Agent), a production AI customer-service platform.
 
