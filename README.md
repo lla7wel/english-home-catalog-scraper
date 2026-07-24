@@ -2,6 +2,8 @@
 
 > Feeds the catalog of [Customer-Service-Agent](https://github.com/lla7wel/Customer-Service-Agent), a production AI customer-service platform.
 
+**Portfolio case study:** [how the catalog fits the production system](https://www.mohamedelbahlool.com/en/work/english-home-platform/)
+
 A local scraper for **English Home Turkey** (`englishhome.com`). It discovers every
 product on the site, opens each product page, and builds a **local product-image
 database**: for every product it saves the product name, product code, barcode,
